@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Emon - Web Developer. Reach out for projects, collaborations, or inquiries." />
+  <meta name="keywords" content="contact, Emon, hire web developer, Bangladesh developer" />
+  <title>Contact | Emon</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand logo-text" href="index.html">EMON<span class="dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="hamburger-icon"><span></span><span></span><span></span></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link hire-btn active" href="contact.html">Hire Me</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-blob blob-1"></div>
+  <div class="container text-center">
+    <p class="mono-text page-tag" data-aos="fade-up">GET IN TOUCH</p>
+    <h1 class="page-hero-title" data-aos="fade-up" data-aos-delay="100">Contact <span class="accent">Me</span></h1>
+    <nav aria-label="breadcrumb" data-aos="fade-up" data-aos-delay="200">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Contact</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- CONTACT INFO -->
+<section class="section-pad">
+  <div class="container">
+    <div class="section-label mono-text" data-aos="fade-up">01 / DIRECT CONTACT</div>
+    <h2 class="section-title mb-5" data-aos="fade-up" data-aos-delay="100">Reach Me <span class="accent">Directly</span></h2>
+    <div class="row g-4 mb-5">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="contact-info-card">
+          <div class="cic-icon"><i class="fas fa-envelope"></i></div>
+          <h5 class="cic-title">Email</h5>
+          <p class="cic-val">emon@email.com</p>
+          <a href="mailto:emon@email.com" class="cic-link mono-text">Send Email <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="contact-info-card">
+          <div class="cic-icon"><i class="fas fa-phone"></i></div>
+          <h5 class="cic-title">Phone</h5>
+          <p class="cic-val">+880 1XXXXXXXXX</p>
+          <a href="tel:+8801XXXXXXXXX" class="cic-link mono-text">Call Now <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="contact-info-card">
+          <div class="cic-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <h5 class="cic-title">Location</h5>
+          <p class="cic-val">Rajshahi, Bangladesh</p>
+          <a href="#map" class="cic-link mono-text">View Map <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div class="section-label mono-text mt-5" data-aos="fade-up">02 / SEND A MESSAGE</div>
+    <h2 class="section-title mb-5" data-aos="fade-up" data-aos-delay="100">Start a <span class="accent">Conversation</span></h2>
+    <div class="row g-5">
+      <div class="col-lg-7" data-aos="fade-right">
+        <div class="contact-form-card">
+          <div id="formSuccess" class="form-success-msg" style="display:none">
+            <i class="fas fa-check-circle me-2"></i> Message sent successfully! I'll get back to you soon.
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="form-group-custom">
+                <label class="form-label-custom mono-text">Your Name *</label>
+                <input type="text" id="fname" class="form-input-custom" placeholder="John Doe" />
+                <span class="field-error" id="fnameErr"></span>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group-custom">
+                <label class="form-label-custom mono-text">Email Address *</label>
+                <input type="email" id="femail" class="form-input-custom" placeholder="john@example.com" />
+                <span class="field-error" id="femailErr"></span>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group-custom">
+                <label class="form-label-custom mono-text">Phone Number</label>
+                <input type="tel" id="fphone" class="form-input-custom" placeholder="+880 1..." />
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group-custom">
+                <label class="form-label-custom mono-text">Service Needed</label>
+                <select id="fservice" class="form-input-custom">
+                  <option value="">Select a service...</option>
+                  <option>Web Development</option>
+                  <option>UI/UX Design & Dev</option>
+                  <option>Responsive Design</option>
+                  <option>SEO Optimization</option>
+                  <option>Website Maintenance</option>
+                  <option>Code Review & Mentoring</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-group-custom">
+                <label class="form-label-custom mono-text">Subject *</label>
+                <input type="text" id="fsubject" class="form-input-custom" placeholder="Project Inquiry" />
+                <span class="field-error" id="fsubjectErr"></span>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-group-custom">
+                <label class="form-label-custom mono-text">Message *</label>
+                <textarea id="fmessage" class="form-input-custom form-textarea" rows="5" placeholder="Tell me about your project..."></textarea>
+                <span class="field-error" id="fmessageErr"></span>
+              </div>
+            </div>
+            <div class="col-12">
+              <button type="button" class="btn-primary-custom w-100" id="sendBtn" onclick="submitForm()">
+                <span id="btnText">Send Message <i class="fas fa-paper-plane ms-2"></i></span>
+                <span id="btnLoading" style="display:none"><i class="fas fa-spinner fa-spin me-2"></i>Sending...</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5" data-aos="fade-left">
+        <div class="contact-sidebar">
+          <div class="cs-item">
+            <div class="cs-icon"><i class="fab fa-whatsapp"></i></div>
+            <div><h6 class="cs-label">WhatsApp</h6><p class="cs-val">+880 1XXXXXXXXX</p></div>
+          </div>
+          <div class="cs-item">
+            <div class="cs-icon"><i class="fab fa-linkedin"></i></div>
+            <div><h6 class="cs-label">LinkedIn</h6><p class="cs-val">linkedin.com/in/emon</p></div>
+          </div>
+          <div class="cs-item">
+            <div class="cs-icon"><i class="fab fa-github"></i></div>
+            <div><h6 class="cs-label">GitHub</h6><p class="cs-val">github.com/emon</p></div>
+          </div>
+          <div class="cs-item">
+            <div class="cs-icon"><i class="fas fa-clock"></i></div>
+            <div><h6 class="cs-label">Response Time</h6><p class="cs-val">Usually within 24 hours</p></div>
+          </div>
+          <div class="availability-widget mt-4">
+            <div class="aw-dot"></div>
+            <div>
+              <p class="aw-status">Currently Available</p>
+              <p class="aw-sub mono-text">Open for new projects</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="section-pad alt-bg" id="map">
+  <div class="container">
+    <div class="section-label mono-text" data-aos="fade-up">03 / LOCATION</div>
+    <h2 class="section-title mb-5" data-aos="fade-up" data-aos-delay="100">Find Me on the <span class="accent">Map</span></h2>
+    <div class="map-wrapper" data-aos="fade-up" data-aos-delay="200">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d233667.8204862493!2d88.52421048757804!3d24.37314559999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fbefa9e77c0033%3A0x88f2e0ec8e76d5fc!2sRajshahi%2C%20Bangladesh!5e0!3m2!1sen!2sbd!4v1704000000000!5m2!1sen!2sbd"
+        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" title="Emon's Location - Rajshahi, Bangladesh">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row align-items-center py-4">
+      <div class="col-md-4">
+        <a class="footer-logo" href="index.html">EMON<span class="dot">.</span></a>
+      </div>
+      <div class="col-md-4 text-center">
+        <p class="footer-copy mono-text">© 2024 Emon. All rights reserved.</p>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <div class="footer-socials d-flex gap-3 justify-content-md-end justify-content-center mt-3 mt-md-0">
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+<script src="script.js"></script>
+</body>
+</html>
